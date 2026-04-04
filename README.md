@@ -1,4 +1,4 @@
-<!-- Profile README — replace placeholder repo links in “Featured repositories” with your real slugs -->
+<!-- Profile README -->
 
 <p align="center">
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 200" role="img" aria-label="Header" width="100%" style="max-width: 920px;">
@@ -90,25 +90,16 @@ Architecting scalable systems with **Laravel** and **microservices**. Focused on
 
 ---
 
-### Current focus
-
-Implementing **Fiber-to-the-Home (FTTH)** infrastructure and optimizing **Laravel 12** performance on **M4 / M5 Apple Silicon**.
-
----
-
 ### Featured repositories
 
 Pin up to **six** repositories on your GitHub profile (**Customize your pins**) so your strongest work stays visible. Suggested order:
 
 | Priority | Repository | What it signals |
 |:---:|:---|:---|
-| **1** | [**DB Manager SaaS**](https://github.com/mohamedashaibi/REPLACE_DB_MANAGER_REPO) | Complex product logic: **MySQL**, **PostgreSQL**, **MongoDB** — built end-to-end. |
-| **2** | [**Modular Laravel / DDD boilerplate**](https://github.com/mohamedashaibi/REPLACE_DDD_BOILERPLATE_REPO) | Clean architecture and boundaries, not “default Laravel only.” |
-| **3** | [**Ride-hailing app (InDrive-style)**](https://github.com/mohamedashaibi/REPLACE_RIDE_HAILING_REPO) | Real-time flows with **Appwrite**, geolocation, and production-style UX. |
-| **4** | [**ERPNext / Frappe extensions**](https://github.com/mohamedashaibi/REPLACE_ERPNEXT_EXTENSIONS_REPO) | Enterprise ecosystems and large-codebase extension work. |
-| **5–6** | *Your call* | e.g. infrastructure, open-source contributions, or a second SaaS line. |
-
-*Replace `REPLACE_*` segments in links with your real repo names.*
+| **1** | [**corenode**](https://github.com/mohamedashaibi/corenode) · CoreNode / **DB Manager** | Full-featured database management app: **Laravel 12**, **Vue 3**, **Inertia**, **Vite** — **MySQL**, **MariaDB**, **PostgreSQL**, **MongoDB**, SQLite, SQL Server; query builder, schema tools, optional SaaS billing; **Electron** and **Flutter** app paths. |
+| **2** | [**SpatulaApi**](https://github.com/mohamedashaibi/SpatulaApi) | **ASP.NET** REST API for the Spatula cooking app — layered services, repositories, Identity area. |
+| **3** | [**spatula-mobile-app**](https://github.com/mohamedashaibi/spatula-mobile-app) | **Ionic** + **Angular** mobile client for Spatula — complements **SpatulaApi**. |
+| **4–6** | *When ready* | e.g. Laravel/DDD boilerplate, ride-hailing / Appwrite, **ERPNext / Frappe** extensions — swap in as you publish them. |
 
 ---
 
@@ -125,7 +116,7 @@ Each flagship repo aims for **recruiter- and client-ready** quality:
 ### Activity & habits
 
 - **Commits:** [Conventional Commits](https://www.conventionalcommits.org/) — e.g. `feat: add real-time driver tracking` instead of vague messages.
-- **Cadence:** Small, steady commits on core products (e.g. DB Manager, ERPNext work) to keep the contribution graph **consistent** — it reads as reliability for international clients.
+- **Cadence:** Small, steady commits on core products (e.g. **corenode**, **Spatula** stack, ERPNext work) to keep the contribution graph **consistent** — it reads as reliability for international clients.
 - **Hygiene:** Tutorial or “hello world” repos are **archived or removed** when they no longer reflect current seniority.
 
 ---
