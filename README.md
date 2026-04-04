@@ -27,7 +27,7 @@
 <table>
 <tr>
 <td width="120" valign="top">
-  <img src="https://github.com/mohamedashaibi.png" alt="Mohamed Ashaibi" width="112" style="border-radius: 16px; border: 1px solid rgba(148,163,184,0.35);"/>
+  <img src="https://github.com/mohamedashaibi.png" alt="Mohamed Ashaibi" width="112" height="112" style="border-radius: 50%; border: 1px solid rgba(148,163,184,0.35); object-fit: cover;"/>
 </td>
 <td valign="middle">
 
