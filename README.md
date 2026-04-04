@@ -27,7 +27,8 @@
 <table>
 <tr>
 <td width="120" valign="top">
-  <img src="https://github.com/mohamedashaibi.png" alt="Mohamed Ashaibi" width="112" height="112" style="border-radius: 50%; border: 1px solid rgba(148,163,184,0.35); object-fit: cover;"/>
+  <!-- Circular crop via PNG alpha (GitHub strips border-radius on <img>; SVG external images are blocked by CSP) -->
+  <img src="assets/profile-avatar.png" width="112" height="112" alt="Mohamed Ashaibi"/>
 </td>
 <td valign="middle">
 
