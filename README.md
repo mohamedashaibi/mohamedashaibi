@@ -99,7 +99,6 @@ Pin up to **six** repositories on your GitHub profile (**Customize your pins**) 
 | **1** | [**corenode**](https://github.com/mohamedashaibi/corenode) · CoreNode / **DB Manager** | Full-featured database management app: **Laravel 12**, **Vue 3**, **Inertia**, **Vite** — **MySQL**, **MariaDB**, **PostgreSQL**, **MongoDB**, SQLite, SQL Server; query builder, schema tools, optional SaaS billing; **Electron** and **Flutter** app paths. |
 | **2** | [**SpatulaApi**](https://github.com/mohamedashaibi/SpatulaApi) | **ASP.NET** REST API for the Spatula cooking app — layered services, repositories, Identity area. |
 | **3** | [**spatula-mobile-app**](https://github.com/mohamedashaibi/spatula-mobile-app) | **Ionic** + **Angular** mobile client for Spatula — complements **SpatulaApi**. |
-| **4–6** | *When ready* | e.g. Laravel/DDD boilerplate, ride-hailing / Appwrite, **ERPNext / Frappe** extensions — swap in as you publish them. |
 
 ---
 
