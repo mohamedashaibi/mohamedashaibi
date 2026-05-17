@@ -27,7 +27,6 @@
 <table>
 <tr>
 <td width="120" valign="top">
-  <!-- Circular crop via PNG alpha (GitHub strips border-radius on <img>; SVG external images are blocked by CSP) -->
   <img src="assets/profile-avatar.png" width="112" height="112" alt="Mohamed Ashaibi"/>
 </td>
 <td valign="middle">
@@ -93,31 +92,12 @@ Architecting scalable systems with **Laravel** and **microservices**. Focused on
 
 ### Featured repositories
 
-Pin up to **six** repositories on your GitHub profile (**Customize your pins**) so your strongest work stays visible. Suggested order:
-
-| Priority | Repository | What it signals |
-|:---:|:---|:---|
-| **1** | [**corenode**](https://github.com/mohamedashaibi/corenode) · CoreNode / **DB Manager** | Full-featured database management app: **Laravel 12**, **Vue 3**, **Inertia**, **Vite** — **MySQL**, **MariaDB**, **PostgreSQL**, **MongoDB**, SQLite, SQL Server; query builder, schema tools, optional SaaS billing; **Electron** and **Flutter** app paths. |
-| **2** | [**SpatulaApi**](https://github.com/mohamedashaibi/SpatulaApi) | **ASP.NET** REST API for the Spatula cooking app — layered services, repositories, Identity area. |
-| **3** | [**spatula-mobile-app**](https://github.com/mohamedashaibi/spatula-mobile-app) | **Ionic** + **Angular** mobile client for Spatula — complements **SpatulaApi**. |
-
----
-
-### What you’ll find in my pinned work
-
-Each flagship repo aims for **recruiter- and client-ready** quality:
-
-- **Preview** — UI screenshot or short GIF (especially for futuristic / data-heavy interfaces).
-- **Architecture** — *why* and *how*, not only features (e.g. modular monolith today to allow **microservice extraction** later).
-- **Quick start** — copy-paste **Docker** flows such as `docker compose up -d` so the project runs locally without guesswork.
-
----
-
-### Activity & habits
-
-- **Commits:** [Conventional Commits](https://www.conventionalcommits.org/) — e.g. `feat: add real-time driver tracking` instead of vague messages.
-- **Cadence:** Small, steady commits on core products (e.g. **corenode**, **Spatula** stack, ERPNext work) to keep the contribution graph **consistent** — it reads as reliability for international clients.
-- **Hygiene:** Tutorial or “hello world” repos are **archived or removed** when they no longer reflect current seniority.
+| Project | Summary |
+|:---|:---|
+| [**corenode**](https://github.com/mohamedashaibi/corenode) | **CoreNode** — database management platform (**Laravel 12**, **Vue 3**, **Inertia**). Connect, query, and administer **MySQL**, **PostgreSQL**, **MongoDB**, and other engines. |
+| [**ebank**](https://github.com/mohamedashaibi/ebank) | **FCMS** — foreign-currency exchange platform for central bank, commercial banks, exchange companies, and citizens (**Laravel 12**, **Vue 3**, REST API). |
+| [**auction_system**](https://github.com/mohamedashaibi/auction_system) | Online auction system — **Vue** frontend and **Laravel** API (`frontend` / `backend`). |
+| [**alkhaleej-backend**](https://github.com/mohamedashaibi/alkhaleej-backend) | Backend API for the **Al Khaleej** application. |
 
 ---
 
