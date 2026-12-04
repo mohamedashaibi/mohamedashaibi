@@ -18,7 +18,7 @@ Tripoli, Libya · GMT+2 · **Open to remote roles and contracts**
 </tr>
 </table>
 
-I build production business systems end to end: Laravel back ends, Vue 3 + Inertia front ends, and ERPNext/Frappe implementations, deployed on Docker and Nginx. 5+ years of shipping, most recently as CTO.
+I build production business systems end to end: Laravel back ends, Vue 3 + Inertia front ends, and ERPNext/Frappe implementations, deployed on Docker and Nginx. 9 years of shipping production systems, most recently as CTO.
 
 **What I've built**
 
