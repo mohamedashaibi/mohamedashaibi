@@ -1,29 +1,3 @@
-<!-- Profile README -->
-
-<p align="center">
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 200" role="img" aria-label="Header" width="100%" style="max-width: 920px;">
-    <defs>
-      <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#0b1220"/>
-        <stop offset="55%" stop-color="#111827"/>
-        <stop offset="100%" stop-color="#0f172a"/>
-      </linearGradient>
-      <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="0%">
-        <stop offset="0%" stop-color="rgba(255,255,255,0)"/>
-        <stop offset="45%" stop-color="rgba(255,255,255,0.06)"/>
-        <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
-      </linearGradient>
-    </defs>
-    <rect width="920" height="200" rx="16" fill="url(#bg)"/>
-    <rect x="24" y="28" width="872" height="144" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
-    <rect x="24" y="28" width="872" height="72" rx="14" fill="url(#shine)"/>
-    <text x="460" y="88" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="600">Mohamed Ashaibi</text>
-    <text x="460" y="128" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14">Systems architecture · Laravel · Microservices · ERP ecosystems</text>
-  </svg>
-</p>
-
-<br />
-
 <table>
 <tr>
 <td width="120" valign="top">
@@ -31,93 +5,59 @@
 </td>
 <td valign="middle">
 
-### Philosophy
+## Mohamed Ashaibi
 
-Architecting scalable systems with **Laravel** and **microservices**. Focused on **Domain-Driven Design (DDD)** and high-performance server infrastructure.
+**Senior Laravel & ERPNext Engineer** · Vue 3 / Inertia · Frappe · Docker
+Tripoli, Libya · GMT+2 · **Open to remote roles and contracts**
 
-<p>
-  <a href="https://github.com/mohamedashaibi"><img src="https://img.shields.io/github/followers/mohamedashaibi?style=for-the-badge&logo=github&label=Follow" alt="GitHub followers"/></a>
-  <a href="https://www.linkedin.com/in/mohamed-ashaibi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://ashaibi.com"><img src="https://img.shields.io/badge/ashaibi.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website ashaibi.com"/></a>
-</p>
+<a href="https://ashaibi.com"><img src="https://img.shields.io/badge/ashaibi.com-0f172a?style=flat-square&logo=googlechrome&logoColor=white" alt="ashaibi.com"/></a>
+<a href="https://www.linkedin.com/in/mohamed-ashaibi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:mohamed@ashaibi.com"><img src="https://img.shields.io/badge/mohamed@ashaibi.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </td>
 </tr>
 </table>
 
----
+I build production business systems end to end: Laravel back ends, Vue 3 + Inertia front ends, and ERPNext/Frappe implementations, deployed on Docker and Nginx. 5+ years of shipping, most recently as CTO.
 
-### Tech stack
+**What I've built**
 
-**Backend**
+- **HR system for a national Ministry of Education.** Payroll, leave and org structure for a large public workforce.
+- **ERPNext rollouts and customizations.** Inventory, POS, procurement, HR/payroll, multi-company consolidation.
+- **Realtime Laravel services.** WebSockets and broadcasting for thousands of concurrent users.
+- **Mobile products.** A sports-pitch booking app live on the App Store and Google Play.
 
-<p>
-  <img alt="PHP 8.4" src="https://img.shields.io/badge/PHP%208.4-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img alt="Laravel 12" src="https://img.shields.io/badge/Laravel%2012-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-</p>
+### Stack
 
-**Architecture**
+![PHP](https://img.shields.io/badge/PHP_8.4-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Inertia](https://img.shields.io/badge/Inertia.js-9553E9?style=flat-square&logo=inertia&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<br/>
+![ERPNext](https://img.shields.io/badge/ERPNext-00838F?style=flat-square&logo=erpnext&logoColor=white)
+![Frappe](https://img.shields.io/badge/Frappe-249361?style=flat-square&logo=frappe&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+<br/>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 
-<p>
-  <img alt="Microservices" src="https://img.shields.io/badge/Microservices-1e293b?style=for-the-badge"/>
-  <img alt="DDD" src="https://img.shields.io/badge/DDD_(Domain--Driven_Design)-5B21B6?style=for-the-badge"/>
-  <img alt="Event-Driven Design" src="https://img.shields.io/badge/Event--Driven_Design-0EA5E9?style=for-the-badge"/>
-  <img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
-</p>
+### Open-source work
 
-**DevOps**
-
-<p>
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
-  <img alt="Nginx" src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
-  <img alt="aaPanel" src="https://img.shields.io/badge/aaPanel-2563EB?style=for-the-badge"/>
-</p>
-
-**Data & platforms** *(representative of product and integration work)*
-
-<p>
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white"/>
-  <img alt="ERPNext" src="https://img.shields.io/badge/ERPNext-00838F?style=for-the-badge&logo=erpnext&logoColor=white"/>
-  <img alt="Frappe" src="https://img.shields.io/badge/Frappe-249361?style=for-the-badge&logo=frappe&logoColor=white"/>
-</p>
-
----
-
-### Featured repositories
-
-| Project | Summary |
+| Project | What it is |
 |:---|:---|
-| [**corenode**](https://github.com/mohamedashaibi/corenode) | **CoreNode** — database management platform (**Laravel 12**, **Vue 3**, **Inertia**). Connect, query, and administer **MySQL**, **PostgreSQL**, **MongoDB**, and other engines. |
-| [**ebank**](https://github.com/mohamedashaibi/ebank) | **FCMS** — foreign-currency exchange platform for central bank, commercial banks, exchange companies, and citizens (**Laravel 12**, **Vue 3**, REST API). |
-| [**auction_system**](https://github.com/mohamedashaibi/auction_system) | Online auction system — **Vue** frontend and **Laravel** API (`frontend` / `backend`). |
-| [**alkhaleej-backend**](https://github.com/mohamedashaibi/alkhaleej-backend) | Backend API for the **Al Khaleej** application. |
+| [**relay**](https://github.com/mohamedashaibi/relay) | AI-first task board with an **MCP server**, so Claude, ChatGPT or any MCP client can pick up tasks, update status and hand work back for review. Laravel 13, Passport, Vue 3, Tailwind 4. English + Arabic (RTL). MIT. |
+| [**corenode**](https://github.com/mohamedashaibi/corenode) | Web database manager for MySQL, MariaDB, PostgreSQL, SQLite, SQL Server and MongoDB. SQL editor, visual query builder with JOINs, schema editor, optional AI query generation. Laravel + Vue 3. |
+| [**ebank**](https://github.com/mohamedashaibi/ebank) | Foreign-currency exchange platform connecting a central bank, commercial banks, exchange companies and citizens, with role-based workflows and approvals. Laravel + Vue 3 + Inertia. |
+| [**odoo-theme-obsidian**](https://github.com/mohamedashaibi/odoo-theme-obsidian) | Modern backend theme for Odoo 19: dark mode, Arabic/RTL-friendly typography, accessible focus states. |
+| [**pos-awesome-v15-custom-erpnext**](https://github.com/mohamedashaibi/pos-awesome-v15-custom-erpnext) | Extended build of the POS Awesome point of sale for ERPNext v15/v16 (Vue 3 + Frappe). |
 
 ---
 
-### GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohamedashaibi&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
-  <img height="165" src="https://streak-stats.demolab.com/?user=mohamedashaibi&theme=github_dark&hide_border=true" alt="Contribution streak"/>
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedashaibi&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most used languages"/>
-</p>
-
----
-
-<div align="center">
-
-**Thanks for visiting**
-
-If our stack or philosophy overlap, connect on [LinkedIn](https://www.linkedin.com/in/mohamed-ashaibi/), visit **[ashaibi.com](https://ashaibi.com)**, or open a discussion on a repository.
-
-</div>
+Writing and reviewing in **English and Arabic**. If you're hiring for Laravel, Vue or ERPNext work, reach me at **mohamed@ashaibi.com** or on [LinkedIn](https://www.linkedin.com/in/mohamed-ashaibi/).
